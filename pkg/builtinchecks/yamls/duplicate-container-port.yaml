@@ -1,0 +1,4 @@
+name: duplicate-container-port-check
+template: duplicate-container-port
+params: {}
+remediation: Ensure each containerPort is unique by port and name protocol.
